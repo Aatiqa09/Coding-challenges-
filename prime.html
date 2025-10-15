@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime No</title>
+</head>
+
+<body>
+    <script>
+        function isPrime(num) {
+            // Numbers less than 2 are not prime
+            if (num < 2) {
+                return false;
+            }
+            // Check divisibility
+            for (let i = 2; i <= num / 2; i++) {
+                if (num % i === 0) {
+                    return false; // Found a divisor, not prime
+                }
+            }
+
+            return true; // No divisors found, number is prime
+        }
+        let number = prompt("Enter a number:");
+        if (isPrime(number)) {
+            console.log(number + " is a prime number.");
+        } else {
+            console.log(number + " is not a prime number.");
+        }
+
+    </script>
+</body>
+
+</html>

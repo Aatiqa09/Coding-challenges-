@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>find largest</title>
+</head>
+
+<body>
+    <script>
+        function findLargest(arr) {
+            // Assume the first is largest
+            let largest = arr[0];
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] > largest) {
+                    largest = arr[i];
+                }
+            }
+
+            return largest;
+        }
+        let numbers = [10, 45, 2, 98, 67, 100, 23];
+        console.log(numbers);        
+        console.log("The largest number is: " + findLargest(numbers));
+
+    </script>
+</body>
+</html>
